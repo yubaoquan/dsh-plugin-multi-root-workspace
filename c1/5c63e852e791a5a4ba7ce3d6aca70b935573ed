@@ -1,0 +1,45 @@
+AGENTS.md
+  s_c8be51e53f3a4e::t_2d5f659d24b1e4 113
+docs/decisions/ADR-0040-auto-review-multi-baseline.md
+  s_c8be51e53f3a4e::t_0499036253d724 116-121
+docs/development/plugin-development-workflow.md
+  s_c8be51e53f3a4e::t_be34fce8f9ed90 10
+docs/guide/user/ssh-remote-environments.en.md
+  s_c8be51e53f3a4e::t_69898523e256b7 10
+docs/guide/user/ssh-remote-environments.md
+  s_c8be51e53f3a4e::t_be5492da4cda09 10
+docs/plans/active/2026-09-12-multi-root-workspace.md
+  s_c8be51e53f3a4e::t_d92643c5e30c3a 110,2623-2634
+docs/reference/README.en.md
+  s_c8be51e53f3a4e::t_8b799410d8659b 44
+docs/reference/README.md
+  s_c8be51e53f3a4e::t_5fcd1ced481030 44
+docs/reference/auto-review-0.2.2-migration.md
+  s_c8be51e53f3a4e::t_32f5090bff0847 133-140
+docs/reference/dsh-0.3.0-migration.md
+  s_c8be51e53f3a4e::t_a375cb62f3663a 11,163-175
+pnpm-workspace.yaml
+  s_c8be51e53f3a4e::t_c26b157aeaa319 23-58,62-307,315-333,339-389,391-407,410-457
+src/auto-review/FORK.md
+  s_c8be51e53f3a4e::t_c45dd3f838037e 9,15
+src/compat/auto-review-contract.ts
+  s_c8be51e53f3a4e::t_8fa8be3abb4af0 57,61-62,64,80
+src/compat/dsh-version.ts
+  s_c8be51e53f3a4e::t_65b5238e180c98 37,217-221,223
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c15c63e852e791a5a4ba7ce3d6aca70b935573ed",
+  "prompts": {},
+  "sessions": {
+    "s_c8be51e53f3a4e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a281c3-30cd-7072-95df-48d2c6a34e7a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "chenfu <chenfu@tsign.cn>"
+    }
+  }
+}

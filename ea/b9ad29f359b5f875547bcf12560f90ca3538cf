@@ -1,0 +1,33 @@
+docs/decisions/ADR-0040-auto-review-multi-baseline.md
+  s_c8be51e53f3a4e::t_81381790c41d87 122-127
+docs/guide/user/ssh-remote-environments.en.md
+  s_c8be51e53f3a4e::t_7848d32e0b57b4 10
+docs/guide/user/ssh-remote-environments.md
+  s_c8be51e53f3a4e::t_9f85eed755c0c5 10
+docs/reference/README.en.md
+  s_c8be51e53f3a4e::t_3bd9ec1c0ea92a 44
+docs/reference/README.md
+  s_c8be51e53f3a4e::t_dfcf4e56ea1cd1 44
+pnpm-workspace.yaml
+  s_c8be51e53f3a4e::t_a7753e445f44ce 23-58,62-307,315-333,339-389,391-407,410-457
+src/auto-review/FORK.md
+  s_c8be51e53f3a4e::t_f0b1df406408d5 9,15
+src/compat/auto-review-contract.ts
+  s_c8be51e53f3a4e::t_b502c92273d80e 57,62-63,65,81
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "eab9ad29f359b5f875547bcf12560f90ca3538cf",
+  "prompts": {},
+  "sessions": {
+    "s_c8be51e53f3a4e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a281c3-30cd-7072-95df-48d2c6a34e7a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "chenfu <chenfu@tsign.cn>"
+    }
+  }
+}
